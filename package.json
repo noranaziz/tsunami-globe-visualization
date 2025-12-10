@@ -1,0 +1,17 @@
+{
+  "name": "tsunami-globe",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "d3": "^7.9.0",
+    "globe.gl": "^2.45.0",
+    "three": "^0.181.2"
+  },
+  "devDependencies": {
+    "vite": "^5.4.21"
+  }
+}

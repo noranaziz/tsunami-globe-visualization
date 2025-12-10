@@ -1,0 +1,58 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden;
+}
+
+#app {
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+#legend{
+    position: absolute;
+    bottom: 20px; 
+    left: 83%; 
+    z-index:10;
+    background: rgba(0, 0, 0, 0.25);
+    padding: 5px;
+    border-radius: 15px;
+    font-family: "Tektur", sans-serif;
+    outline: 2px solid rgb(28, 70, 124);
+    backdrop-filter: blur(10px);
+}
+
+#slider{
+    position: absolute;
+    bottom: 20px; 
+    left: 2%; 
+    z-index:10;
+
+    background: rgba(0, 0, 0, 0.25);
+    border-radius: 15px;
+    font-family: "Tektur", sans-serif;
+    outline: 2px solid rgb(28, 70, 124);
+    backdrop-filter: blur(10px);
+
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.tick {
+    font-family: "Tektur", sans-serif;
+}
+
+.brush .selection {
+  fill: none;
+  stroke: none;
+}
+
+.brush .handle {
+  fill: rgb(62, 123, 202);
+  cursor: ew-resize;
+  height: 15px;
+  transform: translateY(20px)
+}
